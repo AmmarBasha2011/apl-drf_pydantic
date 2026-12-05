@@ -1,0 +1,20 @@
+{
+  "name": "drf_pydantic",
+  "package": "drf-pydantic",
+  "version": "1.0.0",
+  "title": "مكتبة drf_pydantic — مكتبة drf_pydantic للغة APL للغة APL",
+  "description": "مكتبة drf_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة drf_pydantic.",
+  "entry": "drf_pydantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "drf-pydantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "drf_pydantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-drf_pydantic"
+}
